@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Scripture Memorizer", "Scripture Memorizer.csproj", "{A59442FC-6A61-A9CC-2057-0F03C9B78080}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A59442FC-6A61-A9CC-2057-0F03C9B78080}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A59442FC-6A61-A9CC-2057-0F03C9B78080}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A59442FC-6A61-A9CC-2057-0F03C9B78080}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A59442FC-6A61-A9CC-2057-0F03C9B78080}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {46571D7D-C350-455E-A633-F5F39D8374F3}
+	EndGlobalSection
+EndGlobal
